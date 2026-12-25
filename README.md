@@ -23,6 +23,27 @@
 <a href="./Arjun-Resume.pdf">
 <img src="https://img.shields.io/badge/Resume-18181B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
+---
+
+# ✍️ Writing & Articles
+
+I write about my experiences building AI systems, exploring Large Language Models, and learning the engineering behind modern AI.
+
+<div align="center">
+
+<a href="https://medium.com/@arjunbhattarai860">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
+
+<br><br>
+
+**Read my articles on Medium**
+
+[medium.com/@arjunbhattarai860](https://medium.com/@arjunbhattarai860)
+
+</div>
+
+---
 
 <br><br>
 
