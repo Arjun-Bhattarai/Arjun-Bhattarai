@@ -1,41 +1,106 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=250&section=header&text=Arjun%20Bhattarai&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20%20%E2%80%A2%20LLMs%20%20%E2%80%A2%20Backend&descAlignY=63&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=200&section=header&text=Arjun%20Bhattarai&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=AI%20Enthusiast%20%7C%20LLMs%20%7C%20Backend%20Developer&descAlignY=55&descSize=16" />
 
-<br>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+with+LLMs;Exploring+RAG+and+AI+Systems;Developing+Python+Backend+Applications;Learning+by+Building+and+Experimenting" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=850&lines=Hello+World%2C+I'm+Arjun+Bhattarai;Exploring+LLMs+from+the+Inside+Out;Building+RAG+Systems;Engineering+AI-Powered+Backends;Learning+by+Building" />
-
-<br><br>
+<br/>
 
 <a href="https://arjunbhattarai8.com.np">
-<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-&nbsp;
-<a href="https://www.linkedin.com/in/arjun-bhattarai-70a1b7335/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-&nbsp;
-<a href="mailto:arjunbhattarai860@gmail.com">
-<img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:your-email@example.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-&nbsp;
-<a href="./Arjun-Resume.pdf">
-<img src="https://img.shields.io/badge/Resume-18181B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+<a href="https://github.com/Arjun-Bhattarai">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Arjun-Bhattarai&label=Profile%20Views&color=238636&style=flat" />
+
+</div>
+
 ---
 
-# ✍️ Writing & Articles
+## > whoami
+
+Hi, I'm **Arjun Bhattarai**, an undergraduate IT student interested in building AI systems and backend applications.
+
+I enjoy understanding how things work under the hood, experimenting with modern AI technologies, and turning what I learn into working projects.
+
+My current focus is on:
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI agents and LLM applications
+- Python backend development
+- Machine Learning and Deep Learning
+
+---
+
+## Areas of Interest
+
+| Area | Focus |
+|---|---|
+| **LLMs** | GPT architectures, fine-tuning, tokenization, inference |
+| **RAG** | Advanced retrieval, embeddings, reranking, evaluation |
+| **Machine Learning** | Deep learning, model training, experimentation |
+| **Backend Development** | Python, FastAPI, REST APIs, databases |
+
+---
+
+## Tech Arsenal
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp" />
+
+### AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=pytorch" />
+
+`Hugging Face` `LangChain` `Ollama` `ChromaDB` `Embeddings` `Reranking`
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,mysql" />
+
+`SQLAlchemy` `SQLModel` `Pydantic` `JWT` `Alembic`
+
+### Tools & Environment
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux" />
+
+</div>
+
+---
+
+## What I'm Exploring Right Now
+
+| Topic | Current Focus |
+|---|---|
+| **LLM Development** | Training and fine-tuning GPT-style models |
+| **Bilingual LLMs** | Improving Nepali-English language generation |
+| **AI Agents** | Exploring agent architectures and tool calling |
+| **Advanced RAG** | Improving retrieval quality and evaluation |
+| **Backend Systems** | Building reliable APIs with FastAPI |
+
+---
+
+## ✍️ Writing & Articles
 
 I write about my experiences building AI systems, exploring Large Language Models, and learning the engineering behind modern AI.
 
 <div align="center">
 
 <a href="https://medium.com/@arjunbhattarai860">
-<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 **Read my articles on Medium**
 
@@ -45,276 +110,15 @@ I write about my experiences building AI systems, exploring Large Language Model
 
 ---
 
-<br><br>
+## Let's Connect
 
-<img src="https://komarev.com/ghpvc/?username=arjunbhattarai&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
-
-</div>
-
----
-
-## `> whoami`
-
-```text
-Arjun Bhattarai:
-──────────────────────────────────────────────────────
-
-🎓  BEIT Student
-📍  Nepal
-
-🧠  AI / ML
-    ├── Large Language Models
-    ├── Transformers
-    ├── Retrieval-Augmented Generation
-    └── Deep Learning
-
-⚙️  Backend Engineering
-    ├── Python
-    ├── FastAPI
-    ├── PostgreSQL
-    └── Redis
-
-🔬  Approach
-    Learn the fundamentals → Build → Experiment → Iterate
-
-🚀  Status
-    shipping code
-```
-
-I'm interested in understanding **how intelligent systems work under the hood** and building the engineering systems around them.
-
-My primary interests are **AI/ML, Large Language Models, RAG, information retrieval, and backend engineering**.
-
----
-
-# 🧠 Areas of Interest
+I'm always interested in connecting with people working on AI, LLMs, machine learning, and backend development.
 
 <div align="center">
 
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🤖 Large Language Models
-
-Understanding the architecture behind modern language models.
-
-<br>
-
-`Transformers`  
-`Self-Attention`  
-`Multi-Head Attention`  
-`Tokenization`  
-`BPE`  
-`Embeddings`  
-`Positional Encoding`  
-`Causal Language Modeling`  
-`Text Generation`  
-`Fine-Tuning`  
-`GPT Architectures`
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔎 Retrieval & RAG
-
-Exploring how external knowledge can be connected to language models.
-
-<br>
-
-`RAG`  
-`Semantic Search`  
-`Embeddings`  
-`Vector Databases`  
-`ChromaDB`  
-`Query Transformation`  
-`Hybrid Retrieval`  
-`Reranking`  
-`CRAG`  
-`Self-RAG`  
-`RAPTOR`
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🧬 Machine Learning
-
-Interested in the fundamentals behind intelligent models.
-
-<br>
-
-`Deep Learning`  
-`Neural Networks`  
-`Representation Learning`  
-`Computer Vision`  
-`Transfer Learning`  
-`Feature Extraction`  
-`Model Training`  
-`Model Evaluation`  
-`PyTorch`
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚙️ Backend Engineering
-
-Building reliable backend infrastructure for AI-powered systems.
-
-<br>
-
-`Python`  
-`FastAPI`  
-`REST APIs`  
-`PostgreSQL`  
-`SQLAlchemy`  
-`SQLModel`  
-`Redis`  
-`JWT`  
-`RBAC`  
-`Docker`
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
-
-
-# ⚔️ Tech Arsenal
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp" />
-
-<br><br>
-
-### AI / ML
-
-<img src="https://skillicons.dev/icons?i=pytorch,numpy,pandas" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-5A3FC0?style=for-the-badge&logoColor=white"/>
-
-<br><br>
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgresql,redis" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLModel-009688?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-
-<br><br>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,jupyter" />
-
-</div>
-
----
-
-# 🧭 What I'm Exploring Right Now
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 🧠
-
-**LLMs**
-
-Understanding  
-transformers, attention  
-and generation
-
-</td>
-
-<td align="center" width="25%">
-
-### 🔎
-
-**RAG**
-
-Improving retrieval,  
-ranking and  
-grounded generation
-
-</td>
-
-<td align="center" width="25%">
-
-### ⚡
-
-**Backend**
-
-Designing APIs and  
-infrastructure for  
-AI systems
-
-</td>
-
-<td align="center" width="25%">
-
-### 🧪
-
-**Experimentation**
-
-Training, testing,  
-evaluating and  
-iterating
-
-</td>
-</tr>
-</table>
-
-</div>
-
-
-
-# 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/Arjun-Bhattarai">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/arjun-bhattarai-70a1b7335/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://arjunbhattarai8.com.np">
-<img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="mailto:arjunbhattarai860@gmail.com">
-<img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-**Always learning. Always experimenting. Always shipping.**
+<a href="https://github.com/Arjun-Bhattarai">GitHub</a> •
+<a href="https://medium.com/@arjunbhattarai860">Medium</a> •
+<a href="https://arjunbhattarai8.com.np">Portfolio</a>
 
 </div>
 
@@ -322,6 +126,8 @@ iterating
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=130&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161B22,100:0D1117&height=100&section=footer"/>
+
+**Building. Experimenting. Learning.**
 
 </div>
